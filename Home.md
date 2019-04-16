@@ -77,7 +77,7 @@ For KNN I have used KNeighborsClassifier. The classifier took 1s to run. (The ti
 o Also, I have used a grid search to find the best KNN parameters and used it for prediction KNN Accuracy on training dataset = 94.4% and 90.17% for test dataset.
 
 # Conclusion
-➢ Looking at the ROC curve, we can notice that for Facebook dataset Polynomial support vector machine is the best classifier.
+➢ Looking at the ROC curves, we can notice that for Facebook dataset Polynomial support vector machine is the best classifier.
 
 ➢ At last, I have plotted the training and testing error for different algorithms. Above figures show that XGboost Decision tree is the best classifier.
 
