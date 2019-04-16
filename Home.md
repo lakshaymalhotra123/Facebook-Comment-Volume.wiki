@@ -14,6 +14,7 @@ Our features are heavily skewed, so we need to normalize our dataset. Further An
 
 ## Balancing Dataset
 There are two techniques –
+
 ✓ SMOTE (oversampling) which understands the distribution and create more sample.
 ✓ Undersampling which instead of increasing sample size, creates sub-sample where we have equally distributed Target Variable.
 I chose Under sampling because this dataset contains 50k data points and training model after oversampling will consume a lot of time. So, to save time, we chose this technique
