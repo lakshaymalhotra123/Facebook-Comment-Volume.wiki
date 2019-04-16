@@ -16,7 +16,9 @@ Our features are heavily skewed, so we need to normalize our dataset. Further An
 There are two techniques –
 
 ✓ SMOTE (oversampling) which understands the distribution and create more sample.
+
 ✓ Undersampling which instead of increasing sample size, creates sub-sample where we have equally distributed Target Variable.
+
 I chose Under sampling because this dataset contains 50k data points and training model after oversampling will consume a lot of time. So, to save time, we chose this technique
 
 Correlation matrices are the essence of understanding our data. We want to know if there are features that influence heavily on whether a specific target variable is a comment. Below correlation matrix shows that which is data frame is better with regards to comment posts.
