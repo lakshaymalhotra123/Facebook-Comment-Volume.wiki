@@ -6,13 +6,13 @@ I have done the assignment in Python for the below two datasets
 Packages used for Neural Networks and K-Nearest Neighbour
 ANN – TensorFlow using Keras KNN – KNNClassifier
 
-Dataset Overview
+# Dataset Overview
 In this project, we are trying to classify whether 10 or more comments will be posted. After analyzing a dataset, I found 10 best feature which can be used for classification problem. The detailed analysis can be found below:
 Data Pre-processing
 
 Our features are heavily skewed, so we need to normalize our dataset. Further Analysis shows how imbalanced is our original dataset! Most of the posts don’t receive comments. If we use this DataFrame as the base for our predictive models and analysis, we might get a lot of errors and our algorithms will probably overfit since it will "assume" that most posts don’t receive comments. But we don't want our model to assume, we want our model to detect patterns that give signs of comments.
 
-There are two techniques –
+## There are two techniques –
 ✓ SMOTE (oversampling) which understands the distribution and create more sample.
 ✓ Undersampling which instead of increasing sample size, creates sub-sample where we have equally distributed Target Variable.
 I chose Under sampling because this dataset contains 50k data points and training model after oversampling will consume a lot of time. So, to save time, we chose this technique
@@ -23,7 +23,7 @@ Correlation matrices are the essence of understanding our data. We want to know 
 After using correlation box plot between independent and target variables, step function and RFE model, the chosen independent features which best represents Target Variable are as follows:
 D7, D9, D17, D22, CC1, CC2, CC3, CC4, CC5, Base Time
 
-Support Vector Machine
+# Support Vector Machine
 Train Dataset
 SVM Type
 Linear SVM
@@ -40,7 +40,7 @@ Accuracy 86.7% 89.8% 90.4%
 Computation Time 0.74 s 0.92 s 0.84s
 As we can see above, polynomial SVM with 3 degrees best provides the accuracy, hence we can conclude that Poly SVM is better than linear and RBF model.
 
-Decision Tree
+# Decision Tree
 To perform the Decision tree, I have used DecisionTreeClassifier and grid search to find the best parameters which best describe the Target Variable.
 Train Dataset
 Accuracy
@@ -51,7 +51,7 @@ Test Dataset
 Accuracy
 Computation Time 90.68% 0.57 s
 
-XGboost Boosted Decision Tree
+# XGboost Boosted Decision Tree
 To perform the Decision tree, I have used XGBClassifier and grid search to find the best parameters which best describe the Target Variable
 Train Dataset
 Accuracy
@@ -61,14 +61,14 @@ Test Dataset
 Accuracy
 Computation Time 93.16% 5.2 s
 
-Neural Networks
+# Neural Networks
 Neural Networks works great for the classification problem. The model was run 6 times for different layer sizes and no of neurons to best parameters. Optimized ANN Accuracy on training dataset = 90.89% and 89.22% for test dataset.
 
 Inferences from Neural Network figures:
 ➢ Epoch vs accuracy plot shows that as the number of propagations increases the accuracy is changing. In this case epoch of 8 is good after which curve is flattening (with little increase in accuracy or decrease in loss).
 ➢ The second figure shows that ANN with 2 and 3 dense layers with 32, 16 and 8 neurons has the highest accuracy of 91.22%. It means that 2 dense layers with 32 and 16 neurons are more than enough to classify Target Variable.
-KNN
 
+# KNN
 For KNN I have used KNeighborsClassifier. The classifier took 1s to run. (The time is less because I have run KNN code multiple times and Jupyter Notebook saves the result, so, when we run model next time, it takes less time than before)
 o Also, I have used a grid search to find the best KNN parameters and used it for prediction KNN Accuracy on training dataset = 94.4% and 90.17% for test dataset.
 
@@ -76,7 +76,7 @@ o Also, I have used a grid search to find the best KNN parameters and used it fo
 ➢ At last, I have plotted the training and testing error for different algorithms. Above figures show that XGboost Decision tree is the best classifier.
 From the above analysis, we can conclude that the Target variable does not have a linear trend and polynomial with degree 3 and XGboost decision tree are best at classifying comments.
 
-Instructions to run the code:
+**# ## Instructions to run the code:**
 
 • TensorFlow package needs to be installed to model Neural Network.
 
