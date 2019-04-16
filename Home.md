@@ -12,7 +12,8 @@ Data Pre-processing
 
 Our features are heavily skewed, so we need to normalize our dataset. Further Analysis shows how imbalanced is our original dataset! Most of the posts don’t receive comments. If we use this DataFrame as the base for our predictive models and analysis, we might get a lot of errors and our algorithms will probably overfit since it will "assume" that most posts don’t receive comments. But we don't want our model to assume, we want our model to detect patterns that give signs of comments.
 
-## There are two techniques –
+## Balancing Dataset
+There are two techniques –
 ✓ SMOTE (oversampling) which understands the distribution and create more sample.
 ✓ Undersampling which instead of increasing sample size, creates sub-sample where we have equally distributed Target Variable.
 I chose Under sampling because this dataset contains 50k data points and training model after oversampling will consume a lot of time. So, to save time, we chose this technique
