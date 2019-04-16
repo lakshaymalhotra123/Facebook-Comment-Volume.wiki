@@ -76,7 +76,8 @@ o Also, I have used a grid search to find the best KNN parameters and used it fo
 ➢ At last, I have plotted the training and testing error for different algorithms. Above figures show that XGboost Decision tree is the best classifier.
 From the above analysis, we can conclude that the Target variable does not have a linear trend and polynomial with degree 3 and XGboost decision tree are best at classifying comments.
 
-Instructions to run above code:Instructions to run above code: Instructions to run above code: Instructions to run above code: Instructions to run above code: Instructions to run above code:Instructions to run above code: Instructions to run above code: Instructions to run above code: Instructions to run above code: Instructions to run above code: Instructions to run above code:
+Instructions to run the above code:
+
 • TensorFlow package needs to be installed to model Neural Network
 • Please Visit https://www.kaggle.com/mlg-ulb/creditcardfraud site to download the dataset.
 • To view Learning curves for this one is displayed using tensorboard, go to anaconda prompt, change directory to logs folder then type tensorboard –logdir=logs/. Once done, open your browser and type localhost:6006.
