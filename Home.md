@@ -2,7 +2,7 @@ Welcome to the Facebook-Comment-Volume wiki!
 
 I have done the assignment in Python for the below two datasets
 1. Facebook comments count prediction
-2. Credit fraud
+2. Facebook comments Classification
 Packages used for Neural Networks and K-Nearest Neighbour
 ANN – TensorFlow using Keras KNN – KNNClassifier
 
