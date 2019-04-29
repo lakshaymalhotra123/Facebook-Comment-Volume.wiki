@@ -6,7 +6,10 @@ I have done the assignment in Python for the below two datasets
 
 
 Packages used for Neural Networks and K-Nearest Neighbour
-ANN – TensorFlow using Keras KNN – KNNClassifier
+
+ANN – TensorFlow using Keras 
+
+KNN – KNNClassifier
 
 # Dataset Overview
 In this project, we are trying to classify whether 10 or more comments will be posted. After analyzing a dataset, I found 10 best feature which can be used for classification problem. The detailed analysis can be found below:
